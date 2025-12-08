@@ -16,7 +16,7 @@ class Pet(PetBase):
 
 class FeedingScheduleBase(BaseModel):
     time: str
-    portion_size: float
+    portion_size: str
     pet_id: int
 
 class FeedingScheduleCreate(FeedingScheduleBase):

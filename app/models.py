@@ -17,7 +17,7 @@ class FeedingSchedule(Base):
     id = Column(Integer, primary_key=True, index=True)
     pet_id = Column(Integer, ForeignKey("pets.id"))
     time = Column(String)
-    portion_size = Column(Float)
+    portion_size = Column(String)
     
     pet = relationship("Pet", back_populates="schedules")
     logs = relationship("FeedingLog", back_populates="schedule", cascade="all, delete-orphan")
